@@ -13,7 +13,7 @@ from lessons import lessons
 from tasks import practice_tasks
 from questionnaire import questionnaire, likert_scale
 from save_data import (
-    initialize_database,
+    init_db,
     add_participant,
     update_pretest,
     update_nonadaptive,
@@ -29,7 +29,7 @@ st.set_page_config(
 )
 
 # Initialize the participants.xlsx file layout automatically
-initialize_database()
+init_db()
 
 try:
     with open("style.css") as f:
